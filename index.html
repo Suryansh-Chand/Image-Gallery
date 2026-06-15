@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Image Gallery</h1>
+
+    <div class="gallery">
+        <img src="https://picsum.photos/id/1015/300/200" onclick="openLightbox(this)">
+        <img src="https://picsum.photos/id/1016/300/200" onclick="openLightbox(this)">
+        <img src="https://picsum.photos/id/1018/300/200" onclick="openLightbox(this)">
+        <img src="https://picsum.photos/id/1020/300/200" onclick="openLightbox(this)">
+    </div>
+
+    <div id="lightbox">
+        <span class="close" onclick="closeLightbox()">&times;</span>
+        <button class="prev" onclick="changeImage(-1)">❮</button>
+        <img id="lightbox-img">
+        <button class="next" onclick="changeImage(1)">❯</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
